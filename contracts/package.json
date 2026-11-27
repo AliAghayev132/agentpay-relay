@@ -1,0 +1,16 @@
+{
+  "name": "agentpay-relay-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:hsk-testnet": "hardhat run scripts/deploy.js --network hskTestnet",
+    "deploy:hsk-mainnet": "hardhat run scripts/deploy.js --network hskMainnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.17",
+    "solc": "0.8.24"
+  }
+}

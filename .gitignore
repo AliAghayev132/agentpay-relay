@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+docs/demo/*.webm

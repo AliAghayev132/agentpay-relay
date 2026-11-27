@@ -1,0 +1,13 @@
+{
+  "name": "agentpay-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-to-agent payments on HSK Chain through HSP Agentic Payment, with spending policy and human approval.",
+  "license": "MIT",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix web install && npm --prefix contracts install",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test && npm --prefix contracts test"
+  }
+}
