@@ -13,7 +13,7 @@ import { receiptRecorder } from './receipts.js'
 
 const PORT = Number(process.env.PORT ?? 8787)
 const MODE = (process.env.HSP_MODE ?? 'mock') as 'mock' | 'live'
-const MERCHANT_NAME = process.env.MERCHANT_NAME ?? 'CoreStudio'
+const MERCHANT_NAME = process.env.MERCHANT_NAME ?? 'Core Tetym'
 const SELLER_PAY_TO = process.env.SELLER_PAY_TO ?? '0x5e11e700000000000000000000000000000000a1'
 
 const hsp: HspClient =
