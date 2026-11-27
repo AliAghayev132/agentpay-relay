@@ -84,6 +84,10 @@ Then set `RECEIPTS_CONTRACT`, `RECEIPTS_RPC` and `RECORDER_PRIVATE_KEY` in `serv
 - The relay never creates a duplicate order to recover from a slow status. It keeps polling the same `flow_id` and `payment_request_id`.
 - The seller trusts only its own `query_payment` check, never a claim from the buyer.
 
+## Demo
+
+[Watch the demo video (32 s, mock mode)](docs/demo/agentpay-relay-demo.mp4)
+
 ## License
 
 MIT
